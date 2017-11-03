@@ -1,7 +1,13 @@
 # COBIT 4.1: Podprtost procesa AI6 Upravljajte spremembe s storitvijo GitHub
 
 Kontrolni cilji procesa AI6, ki so podrpti s storitvijo GitHub so:
-1. AI6.1 Standardi in postopki sprememb 
-1. AI6.3 Nujne spremembe
-1. AI6.4 Spremljanje statusa sprememb in poročanje
-1. AI6.5 Zaključek spremembe in dokumentacija
+1. AI6.1 Standardi in postopki sprememb: 
+Github ima vzpostavljene postopke za enotno in standardno upravljanje sprememb kar se tiče aplikacij, procesov, sistemskih parametrov,...
+Z repozitoriji loči projekte med seboj in omogoča upravljanje sprememb le teh na enem mestu z lahkoto.
+1. AI6.2 Ocena vpliva, razvrščanje po pomembnosti in odobravanje:
+Github omogoča ocenjevanje težav, s katerimi se projekt sooča med izvajanjem ter s tem omogoča, da se le te težave razvrščajo po pomembnosti z uporabo "labels", katere ločijo te težave tudi z barvo (močnejše odražanje pomembnosti težave)
+1. AI6.4 Spremljanje statusa sprememb in poročanje:
+Github omogoča spremljanje statusa sprememb preko stolpcev, ki odražajo določene faze v katerih se težava nanaša. V vsak stolpec lahko dodamo težave preko t.i. kartic. Ti stolpci jasno odražajo in poročajo kako reševanje posamezne težave napreduje. Pri vsaki težavi omogoča tudi komentiranje in zapisovanje opomb.
+1. AI6.5 Zaključek spremembe in dokumentacija:
+ob implementiranih spremembah github omogoča, da uporabniki posodabljajo dokumentacijo projekta. Z t.i. "Commit" ukazom Github omogoča, da preko opomb, ki jih dodamo vsakemu commitu hitro poiščemo določene spremembe, ki smo jih naredili v določenem času na dejavnem projektu.
+
